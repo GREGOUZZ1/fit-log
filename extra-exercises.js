@@ -35,7 +35,7 @@ squatbar|Squat arrière avec barre|Jambes|Barre|150|Quadriceps, fessiers, adduct
 front|Squat avant avec barre|Jambes|Barre|150|Quadriceps, fessiers, haut du dos|Cale la barre devant les épaules, coudes hauts. Descends sans laisser le torse s’affaisser puis remonte.
 dbsplit|Fente bulgare avec haltères|Jambes|Haltères|90|Quadriceps, fessiers|Pose le pied arrière sur un banc stable. Descends sur la jambe avant puis remonte par le pied entier.
 walklunge|Fentes marchées|Jambes|Haltères|90|Quadriceps, fessiers|Avance d’un pas, fléchis les deux genoux et pousse sur le pied avant pour enchaîner l’autre côté.
-stepup|Montée sur caisson avec haltères|Jambes|Haltères|90|Quadriceps, fessiers|Place tout le pied sur un caisson stable. Monte grâce à la jambe du dessus et contrôle la descente.
+stepup|Step up · Montée sur caisson avec haltères|Jambes|Haltères|90|Quadriceps, fessiers|Place tout le pied sur un caisson stable. Monte grâce à la jambe du dessus et contrôle la descente.
 goodmorning|Good morning|Jambes|Barre|120|Ischio-jambiers, fessiers, érecteurs du rachis|Place une barre légère sur les trapèzes. Recule les hanches avec les genoux souples puis redresse le buste.
 barhip|Hip thrust avec barre|Fessiers|Barre|120|Grand fessier, ischio-jambiers|Appuie les omoplates sur le banc et protège le bassin. Monte les hanches en poussant dans les pieds.
 glutebridge|Pont fessier au sol|Fessiers|Poids du corps|60|Grand fessier, ischio-jambiers|Sur le dos, genoux fléchis, pousse dans les talons pour soulever les hanches puis redescends.
@@ -68,3 +68,4 @@ rotary|Rotation du buste à la machine|Abdos|Machine|60|Obliques|Ajuste les appu
 woodchop|Rotation diagonale à la poulie|Abdos|Poulie|60|Obliques, transverse|Place-toi de profil à la poulie haute. Ramène la poignée en diagonale vers la hanche opposée sans tirer brusquement.|tower
 reversecrunch|Crunch inversé|Abdos|Poids du corps|45|Grand droit|Sur le dos, genoux fléchis, décolle légèrement le bassin en amenant les genoux vers le torse.
 deadbug|Dead bug|Abdos|Poids du corps|45|Transverse, grand droit|Sur le dos, tends un bras et la jambe opposée sans creuser le bas du dos, puis alterne.`.split('\n').map(line => line.split('|'));
+
