@@ -2,31 +2,39 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#141615">
-  <meta name="description" content="Carnet de musculation avec 100 exercices, machines illustrées, récupération chronométrée et graphiques de progression.">
-  <title>Fit Log · Carnet de musculation</title>
-  <link rel="stylesheet" href="style.css?v=anatomie-2">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111315">
+  <meta name="description" content="Fit Log — ton carnet de musculation. Crée tes séances, note tes charges et suis tes progrès.">
+  <title>Fit Log — Ton terrain de progression</title>
+  <link rel="stylesheet" href="style.css?v=fitlog-3">
   <script defer src="machines.js?v=muscles-1"></script>
   <script defer src="extra-exercises.js?v=muscles-1"></script>
   <script defer src="exercises.js?v=muscles-1"></script>
   <script defer src="anatomy-shapes.js"></script>
   <script defer src="anatomy.js?v=anatomie-2"></script>
-  <script defer src="app.js?v=muscles-1"></script>
+  <script defer src="app.js?v=fitlog-3"></script>
 </head>
 <body>
-  <header class="bar">
-    <div class="shell top">
-      <a class="brand" href="#exercices"><span class="logo" aria-hidden="true">↗</span> FIT<span>LOG</span></a>
-      <nav aria-label="Navigation principale">
-        <a href="#exercices">Exercices</a><a href="#seances">Mes séances</a><a href="#progression">Progression</a>
-      </nav>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#accueil" aria-label="Fit Log, accueil"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 24 13 8h6l-3 7h10l-3 6H13l-1 3z" fill="currentColor"/></svg></span><span>FIT<span class="brand-accent">LOG</span><small>TRAINING JOURNAL</small></span></a>
+      <div class="nav-label">ESPACE ENTRAÎNEMENT</div>
+      <nav id="navigation" aria-label="Navigation principale"></nav>
+      <div class="sidebar-bottom"><div class="connection"><span></span> Carnet personnel</div><p>Tes performances, sur ton appareil.</p></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <a class="mobile-brand brand" href="#accueil"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 24 13 8h6l-3 7h10l-3 6H13l-1 3z" fill="currentColor"/></svg></span> FIT<span class="brand-accent">LOG</span></a>
+        <span class="breadcrumb">FIT LOG <span>/</span> <strong id="page-label">Accueil</strong></span>
+        <div class="top-date"><span class="live-dot"></span><span id="today-label"></span></div>
+      </header>
+      <main id="main" class="content"></main>
+      <footer class="footer">FIT LOG / TRAINING JOURNAL <span>Carnet indépendant · Enregistrement local</span></footer>
     </div>
-  </header>
-  <main class="shell" id="main"></main>
+  </div>
   <aside id="timer" class="timer" hidden></aside>
   <dialog id="details" aria-labelledby="exercise-dialog-title"></dialog>
-  <p id="notice" class="notice" role="status"></p>
-  <footer class="shell footer">Fit Log · Carnet indépendant pour tes entraînements en salle.</footer>
+  <dialog id="picker" aria-labelledby="picker-title"></dialog>
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
 </body>
 </html>
