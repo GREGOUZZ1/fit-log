@@ -108,7 +108,8 @@ function muscleView(side, label, active) {
   const prefix = 'anatomy-' + side;
   const shape = (className, path, fill = '') =>
     `<path class="${className}" d="${path}"${fill ? ' fill="'+fill+'"' : ''}/>`;
-  const target = path => shape('muscle-region is-target', path, 'url(#'+prefix+'-target)');
+  // Keep target paths separate from the neutral muscle-region class: the latter sets a CSS fill.
+  const target = path => shape('muscle-target', path, 'url(#'+prefix+'-target)');
   const mirrored = paths => `<g>${paths}</g><g transform="translate(1024 0) scale(-1 1)">${paths}</g>`;
 
   const surfaces = parts.map(([region, path]) => {
@@ -130,7 +131,8 @@ function muscleView(side, label, active) {
     .join('');
   const anatomicalLines = contours.map(path => shape('muscle-contour', path)).join('');
 
-  return `<div class="muscle-view">
+  const hasTargets = surfaces.includes('class="muscle-target"') || highlights.includes('class="muscle-target"') || additionalHighlights.length > 0;
+  return `<div class="muscle-view${hasTargets ? ' has-targets' : ''}">
     <svg viewBox="158 42 708 1420" aria-hidden="true" focusable="false">
       <defs>
         <linearGradient id="${prefix}-body" x1="0" y1="0" x2=".82" y2="1" gradientUnits="objectBoundingBox">
@@ -139,9 +141,9 @@ function muscleView(side, label, active) {
           <stop offset="1" stop-color="#e5ebeb"/>
         </linearGradient>
         <linearGradient id="${prefix}-target" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
-          <stop offset="0" stop-color="#ffad75"/>
-          <stop offset=".52" stop-color="#f27a42"/>
-          <stop offset="1" stop-color="#c64c27"/>
+          <stop offset="0" stop-color="#ffb45f"/>
+          <stop offset=".52" stop-color="#ff7838"/>
+          <stop offset="1" stop-color="#df431d"/>
         </linearGradient>
         <clipPath id="${prefix}-outline"><path d="${outline}"/></clipPath>
       </defs>
@@ -154,6 +156,7 @@ function muscleView(side, label, active) {
       </g>
     </svg>
     <span class="muscle-view-label">${label}</span>
+    <span class="muscle-view-status">${hasTargets ? 'Muscles ciblés' : 'Pas de zone ciblée sur cette vue'}</span>
   </div>`;
 }
 
@@ -166,7 +169,8 @@ function muscleMap(muscles) {
     </div>
     <figcaption class="muscle-legend">
       <span class="muscle-swatch" aria-hidden="true"></span>
-      <span>${escapeHtml(muscles)}</span>
+      <span><strong>Orange : muscles ciblés</strong><br>${escapeHtml(muscles)}</span>
     </figcaption>
   </figure>`;
 }
+
