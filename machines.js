@@ -19,6 +19,7 @@ const machines = {
   abductor:'Machine à abducteurs',
   seatedCalf:'Machine à mollets assis',
   thrust:'Machine à hip thrust',
+  gluteExtension:'Machine à extension de hanche (Glute extension)',
   shoulder:'Presse épaules assise',
   latRaise:'Machine à élévations latérales',
   preacher:'Machine à curl au pupitre',
@@ -39,6 +40,7 @@ const originalMachines = {
 };
 
 const machinePhotos = {
+  gluteExtension: ["https://images.jhtassets.com/uploads/MGM0614-34AB.jpg","https://cpo.matrixfitness.com/products/strength/ultra/ultra-glute-black-matte-black-pads/","Modèle Matrix Ultra Glute · G7-S78"],
   chest: ["https://images.jhtassets.com/323e9e0156e491ca216b7354178d3a4c87d38676/transformed/w_2000","https://world.matrixfitness.com/eng/strength/single-station/g7-s13-converging-chest-press","Modèle Matrix Fitness"],
   decline: ["https://commercial.fitnessexperience.ca/cdn/shop/products/MX21_MAGNUMMG-PL15verticaldeclinebenchpress_BlkMatte_hero_2048x.jpg?v=1620419359","https://commercial.fitnessexperience.ca/products/matrix-magnum-vertical-decline-bench","Modèle Matrix Fitness"],
   smith: ["https://fitnessexperience.ca/cdn/shop/files/MX21_MAGNUMMG-PL62-03smithmachine_MatteBlk_hero.jpg?crop=center&height=2400&v=1699554922&width=2400","https://fitnessexperience.ca/products/magnum-smith-machine","Modèle Matrix Fitness"],
@@ -81,3 +83,4 @@ function machineFigure(id) {
     <a class="photo-source" href="${escapeHtml(source)}" target="_blank" rel="noopener noreferrer">Voir la source de la photo ↗</a></figcaption>
   </figure>`;
 }
+
