@@ -35,7 +35,7 @@ squatbar|Squat arrière avec barre|Jambes|Barre|150|Quadriceps, fessiers, adduct
 front|Squat avant avec barre|Jambes|Barre|150|Quadriceps, fessiers, haut du dos|Cale la barre devant les épaules, coudes hauts. Descends sans laisser le torse s’affaisser puis remonte.
 dbsplit|Fente bulgare avec haltères|Jambes|Haltères|90|Quadriceps, fessiers|Pose le pied arrière sur un banc stable. Descends sur la jambe avant puis remonte par le pied entier.
 walklunge|Fentes marchées|Jambes|Haltères|90|Quadriceps, fessiers|Avance d’un pas, fléchis les deux genoux et pousse sur le pied avant pour enchaîner l’autre côté.
-stepup|Step up · Montée sur caisson avec haltères|Jambes|Haltères|90|Quadriceps, fessiers|Place tout le pied sur un caisson stable. Monte grâce à la jambe du dessus et contrôle la descente.
+stepup|Step up à la poulie|Jambes|Poulie|90|Quadriceps, fessiers|Place un caisson stable devant une poulie basse sans gêner le câble. Tiens la poignée, pose tout un pied sur le caisson et monte en poussant sur cette jambe, sans tirer avec le bras ni prendre d’élan. Redescends lentement, puis change de côté.|tower
 goodmorning|Good morning|Jambes|Barre|120|Ischio-jambiers, fessiers, érecteurs du rachis|Place une barre légère sur les trapèzes. Recule les hanches avec les genoux souples puis redresse le buste.
 barhip|Hip thrust avec barre|Fessiers|Barre|120|Grand fessier, ischio-jambiers|Appuie les omoplates sur le banc et protège le bassin. Monte les hanches en poussant dans les pieds.
 glutebridge|Pont fessier au sol|Fessiers|Poids du corps|60|Grand fessier, ischio-jambiers|Sur le dos, genoux fléchis, pousse dans les talons pour soulever les hanches puis redescends.
