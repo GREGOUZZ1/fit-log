@@ -1,6 +1,6 @@
 const exerciseAliases = {
   rdl:['romanian deadlift','soulevé de terre roumain'],
-  stepup:['step-up','stepup','montée sur caisson avec haltères'],
+  stepup:['step-up','stepup','montée sur caisson à la poulie','cable step up','cable step-up'],
   kick:['kickback','kickback poulie','kick-back poulie','cable kickback','extension de hanche à la poulie'],
   gluteextension:['glut extension','extension fessiers','extension fessier','glute machine','kickback machine']
 };
